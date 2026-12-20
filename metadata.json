@@ -1,0 +1,6 @@
+{
+  "name": "آزمایشگاه مدار کلید تبدیل",
+  "description": "شبیه‌ساز تعاملی و مدل سه‌بعدی مدار کلید تبدیل با قابلیت چیدمان قطعات روی برد، سیم‌کشی دستی و بررسی جریان الکتریکی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
