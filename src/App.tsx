@@ -482,6 +482,15 @@ export default function App() {
         </div>
       )}
 
+      {/* Persistent instructor credit shown in corner across all views */}
+      <div
+        className={`fixed top-[62px] right-5 z-20 pointer-events-none select-none text-xs font-semibold tracking-tight ${
+          dark ? 'text-slate-200/90' : 'text-slate-800/90'
+        }`}
+      >
+        مدرس امیر حسینی زاد
+      </div>
+
       <main className="w-full h-full">
         {viewMode === '3d' ? (
           <CircuitScene

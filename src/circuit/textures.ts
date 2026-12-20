@@ -103,7 +103,16 @@ export function createTrainerBoardTexture(maxAnisotropy: number): THREE.CanvasTe
   ctx.fillStyle = 'rgba(226, 232, 240, 0.5)';
   ctx.font = '600 22px "JetBrains Mono", monospace';
   ctx.textAlign = 'left';
-  ctx.fillText('TWO-WAY SPDT TRAINER  ·  220V ~ 50Hz', 68, 72);
+  ctx.fillText('LIGHTING SWITCH TRAINER  ·  220V ~ 50Hz', 68, 72);
+
+  // Instructor credit silkscreen on top-right corner of board
+  ctx.save();
+  ctx.direction = 'rtl';
+  ctx.fillStyle = 'rgba(226, 232, 240, 0.78)';
+  ctx.font = '600 28px "Vazirmatn", sans-serif';
+  ctx.textAlign = 'right';
+  ctx.fillText('مدرس امیر حسینی زاد', w - 68, 72);
+  ctx.restore();
 
   // Subtle wire lane color ticks along bottom edge
   const legend = [

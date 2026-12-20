@@ -180,6 +180,18 @@ export function Schematic2D({
         >
           {schematicCode}
         </text>
+        <text
+          x="1002"
+          y="54"
+          textAnchor="end"
+          fontSize="13"
+          fontWeight="600"
+          fill={ink}
+          direction="rtl"
+          opacity="0.82"
+        >
+          مدرس امیر حسینی زاد
+        </text>
 
         {/* Wires */}
         {circuitState.wires.map((w) => {
